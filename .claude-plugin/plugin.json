@@ -1,0 +1,10 @@
+{
+  "name": "ste-relay",
+  "version": "1.0.0",
+  "description": "Simplified Technical English that passes down the subagent chain: the ste-writing skill, a linter, and a hook that checks every subagent task and hands the STE rule to the next level.",
+  "author": { "name": "Milo Lamar" },
+  "homepage": "https://github.com/mdlamar/claude-ste-relay",
+  "repository": "https://github.com/mdlamar/claude-ste-relay",
+  "license": "MIT",
+  "keywords": ["ste", "asd-ste100", "simplified-technical-english", "subagents", "writing", "ai-slop"]
+}

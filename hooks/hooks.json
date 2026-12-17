@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/ste_relay.py\" prompt || python \"${CLAUDE_PLUGIN_ROOT}/hooks/ste_relay.py\" prompt", "timeout": 10 } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Skill", "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/ste_relay.py\" skill || python \"${CLAUDE_PLUGIN_ROOT}/hooks/ste_relay.py\" skill", "timeout": 10 } ] },
+      { "matcher": "Agent|Task", "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/ste_relay.py\" agent || python \"${CLAUDE_PLUGIN_ROOT}/hooks/ste_relay.py\" agent", "timeout": 10 } ] }
+    ]
+  }
+}
