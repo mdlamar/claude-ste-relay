@@ -1,0 +1,14 @@
+{
+  "name": "ste-relay",
+  "description": "Simplified Technical English for Claude Code that passes down the subagent chain.",
+  "owner": {
+    "name": "Milo Lamar"
+  },
+  "plugins": [
+    {
+      "name": "ste-relay",
+      "source": "./",
+      "description": "Simplified Technical English that passes down the subagent chain."
+    }
+  ]
+}
